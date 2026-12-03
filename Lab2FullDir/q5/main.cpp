@@ -222,7 +222,7 @@ public:
 };
 
 class StackUsingTwoQueue {
-    
+
 };
 
 class QueueUsingTwoStacks {
