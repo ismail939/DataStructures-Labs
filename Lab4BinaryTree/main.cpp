@@ -26,10 +26,10 @@ class Node{
     }
 };
 
-class BinaryTree{
+class BinarySearchTree{
     Node* root;
     public:
-    BinaryTree(){
+    BinarySearchTree(){
         root = nullptr;
     }
     void Add(int data){
@@ -158,7 +158,7 @@ class BinaryTree{
 
 int main()
 {
-    BinaryTree T1;
+    BinarySearchTree T1;
     T1.Add(4);
     T1.Add(6);
     T1.Add(2);
