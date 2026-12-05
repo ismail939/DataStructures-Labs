@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1796485776 source:/home/ismail939/ITI/DS/Lab4BinaryTree/main.cpp
+	<iostream>
+	<queue>
+	<stack>
+
